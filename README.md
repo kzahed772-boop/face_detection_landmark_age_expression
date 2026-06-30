@@ -7,11 +7,11 @@
 https://face-detection-expression.vercel.app/
 
 # OUTPUT IMAGES:- 
+<img width="1672" height="941" alt="Natural Expression" src="https://github.com/user-attachments/assets/95816892-fd1f-4652-be54-0b0fd6ed909f" />
 
-<img width="1920" height="908" alt="Image" src="https://github.com/user-attachments/assets/b87b861f-3882-4c44-a6c9-61c27843042b" />  
-<img width="1920" height="881" alt="Image" src="https://github.com/user-attachments/assets/d9512349-5d78-4931-b2b4-e5fef693d28e" /> 
-<img width="1920" height="885" alt="Image" src="https://github.com/user-attachments/assets/a3810f4b-2924-4af2-ab25-c4aa9b46ecc1" />
-<img width="1920" height="879" alt="Image" src="https://github.com/user-attachments/assets/1e863de4-3aab-4919-b814-34381d33f5b9" />
+<img width="1672" height="941" alt="Happy Expression" src="https://github.com/user-attachments/assets/903c7f5f-f191-4b8f-9f8d-a6e1001a55c0" />
+
+<img width="1672" height="941" alt="Sad Expression" src="https://github.com/user-attachments/assets/10a404ee-0854-4a90-b148-0eff800a1d26" />
 
 
 
